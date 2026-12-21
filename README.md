@@ -24,7 +24,7 @@
 
 <!-- SHIXU_DOWNLOADS_START -->
 - [下载稳定版（推荐）](https://github.com/ZSTDJan/shixu/releases/download/v0.3.18/SHIXU-0.3.18-win-x64-setup.exe) · 0.3.18 · [更新说明](https://github.com/ZSTDJan/shixu/releases/tag/v0.3.18) — 适合日常持续使用。
-- **下载尝鲜版**：暂未发布。
+- [下载尝鲜版](https://github.com/ZSTDJan/shixu/releases/download/v0.3.19/SHIXU-0.3.19-preview-win-x64-setup.exe) · 0.3.19 · [更新说明](https://github.com/ZSTDJan/shixu/releases/tag/v0.3.19) — 提前体验新功能，参与测试反馈。
 <!-- SHIXU_DOWNLOADS_END -->
 
 **升级提醒**　旧版应用密码不会自动转成资料库密码。需要保护的库，请逐个打开，在「设置 → 资料库 → 设置密码」中重新设置。
