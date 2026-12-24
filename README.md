@@ -12,7 +12,7 @@
 
 事序的资料保存在独立的本地文件夹里，可以整库备份、用网盘同步，也可以复制到另一台电脑接着用。
 
-[![事序功能总览](assets/00-cover.png)](assets/00-cover.png)
+[![事序 SHIXU 功能总览](assets/periwinkle/01.webp)](assets/periwinkle/01.png)
 
 [下载与环境](#下载与环境) · [功能](#功能) · [功能配图](#功能配图) · [首次使用](#首次使用) · [反馈与支持](#反馈与支持)
 
@@ -49,32 +49,30 @@
 
 ## 功能配图
 
-点击图片查看原图。
+点击图片查看高清原图。时间识别和个人摘录为开发版演示，待办转事项等功能从 0.3.19 尝鲜版起提供。
+
+<a href="assets/periwinkle/02.png"><img src="assets/periwinkle/02.webp" alt="功能全景 · 重新定义待办" width="960" loading="lazy"></a>
 
 <table class="gallery">
 <tr>
-<td width="50%"><a href="assets/01-workbench.png"><img src="assets/01-workbench.png" alt="总览工作台" width="480" loading="lazy"></a><br>总览工作台</td>
-<td width="50%"><a href="assets/02-tasks.png"><img src="assets/02-tasks.png" alt="待办列表与四象限" width="480" loading="lazy"></a><br>待办列表与四象限</td>
+<td width="50%"><a href="assets/periwinkle/03.png"><img src="assets/periwinkle/03.webp" alt="总览工作台 · 常用放眼前，开工更快" width="480" loading="lazy"></a><br>总览工作台</td>
+<td width="50%"><a href="assets/periwinkle/04.png"><img src="assets/periwinkle/04.webp" alt="桌面小窗与收集板 · 随手收，随时用" width="480" loading="lazy"></a><br>桌面小窗与收集板</td>
 </tr>
 <tr>
-<td width="50%"><a href="assets/03-calendar.png"><img src="assets/03-calendar.png" alt="年、月、周日历" width="480" loading="lazy"></a><br>年、月、周日历</td>
-<td width="50%"><a href="assets/04-quick-capture.png"><img src="assets/04-quick-capture.png" alt="快速收集" width="480" loading="lazy"></a><br>快速收集</td>
+<td width="50%"><a href="assets/periwinkle/05.png"><img src="assets/periwinkle/05.webp" alt="待办与附件 · 待办记好，附件跟着走" width="480" loading="lazy"></a><br>待办与附件</td>
+<td width="50%"><a href="assets/periwinkle/06.png"><img src="assets/periwinkle/06.webp" alt="时间识别与排期 · 先分轻重，再排时间" width="480" loading="lazy"></a><br>时间识别与排期</td>
 </tr>
 <tr>
-<td width="50%"><a href="assets/05-collection-board.png"><img src="assets/05-collection-board.png" alt="收集板" width="480" loading="lazy"></a><br>收集板</td>
-<td width="50%"><a href="assets/06-journal.png"><img src="assets/06-journal.png" alt="图文随记" width="480" loading="lazy"></a><br>图文随记</td>
+<td width="50%"><a href="assets/periwinkle/07.png"><img src="assets/periwinkle/07.webp" alt="待办转事项 · 小事随手记，大事接着办" width="480" loading="lazy"></a><br>待办转事项</td>
+<td width="50%"><a href="assets/periwinkle/08.png"><img src="assets/periwinkle/08.webp" alt="事项与过程轴 · 借到扇子，火灭了吗" width="480" loading="lazy"></a><br>事项与过程轴</td>
 </tr>
 <tr>
-<td width="50%"><a href="assets/07-issues.png"><img src="assets/07-issues.png" alt="事项与过程" width="480" loading="lazy"></a><br>事项与过程</td>
-<td width="50%"><a href="assets/08-handover.png"><img src="assets/08-handover.png" alt="资料包交接" width="480" loading="lazy"></a><br>资料包交接</td>
+<td width="50%"><a href="assets/periwinkle/09.png"><img src="assets/periwinkle/09.webp" alt="随记与打印 · 把一天写成图文日记" width="480" loading="lazy"></a><br>随记与打印</td>
+<td width="50%"><a href="assets/periwinkle/10.png"><img src="assets/periwinkle/10.webp" alt="主动 AI 与 MCP · AI 就在手边" width="480" loading="lazy"></a><br>主动 AI 与 MCP</td>
 </tr>
 <tr>
-<td width="50%"><a href="assets/09-export-template.png"><img src="assets/09-export-template.png" alt="导出模板" width="480" loading="lazy"></a><br>导出模板</td>
-<td width="50%"><a href="assets/10-themes.png"><img src="assets/10-themes.png" alt="主题与配色" width="480" loading="lazy"></a><br>主题与配色</td>
-</tr>
-<tr>
-<td width="50%"><a href="assets/11-library.png"><img src="assets/11-library.png" alt="独立事项库" width="480" loading="lazy"></a><br>独立事项库</td>
-<td width="50%"><a href="assets/12-mcp.png"><img src="assets/12-mcp.png" alt="通过 MCP 连接 AI" width="480" loading="lazy"></a><br>通过 MCP 连接 AI</td>
+<td width="50%"><a href="assets/periwinkle/11.png"><img src="assets/periwinkle/11.webp" alt="导出与交接 · 记下经过，交接有据" width="480" loading="lazy"></a><br>导出与交接</td>
+<td width="50%"><a href="assets/periwinkle/12.png"><img src="assets/periwinkle/12.webp" alt="外观与本地资料库 · 外观随你，资料归你" width="480" loading="lazy"></a><br>外观与本地资料库</td>
 </tr>
 </table>
 
