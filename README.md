@@ -23,8 +23,9 @@
 **Win10 支持范围：** Windows 10 专业版 22H2 x64（19045.6456）。其它 Win10 版本、LTSC、ARM 和跨屏尚未验证。
 
 <!-- SHIXU_DOWNLOADS_START -->
-- [下载稳定版（推荐）](https://github.com/ZSTDJan/shixu/releases/download/v0.3.18/SHIXU-0.3.18-win-x64-setup.exe) · 0.3.18 · [更新说明](https://github.com/ZSTDJan/shixu/releases/tag/v0.3.18) — 适合日常持续使用。
+- [下载稳定版（推荐）](https://github.com/ZSTDJan/shixu/releases/download/v0.3.21/SHIXU-0.3.21-win-x64-setup.exe) · 0.3.21 · [更新说明](https://github.com/ZSTDJan/shixu/releases/tag/v0.3.21) — 适合日常持续使用。
 - [下载尝鲜版](https://github.com/ZSTDJan/shixu/releases/download/v0.3.20/SHIXU-0.3.20-preview-win-x64-setup.exe) · 0.3.20 · [更新说明](https://github.com/ZSTDJan/shixu/releases/tag/v0.3.20) — 提前体验新功能，参与测试反馈。
+当前稳定版已包含这批尝鲜改动，日常使用建议选择稳定版。
 <!-- SHIXU_DOWNLOADS_END -->
 
 **升级提醒**　旧版应用密码不会自动转成资料库密码。需要保护的库，请逐个打开，在「设置 → 资料库 → 设置密码」中重新设置。
