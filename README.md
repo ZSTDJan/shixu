@@ -2,7 +2,7 @@
 
 [打开事序介绍网站](https://zstdjan.github.io/shixu/)
 
-手搓了一款叫「事序」的 Windows 待办软件。
+一款叫「事序」的 Windows 待办软件。
 
 平时可以贴便签、列待办、写图文日记，也能在日历里看安排。
 
@@ -11,6 +11,10 @@
 需要汇报或交接时，可以按模板把事项和过程记录导出成 PDF 或 Word，也可以连同原始附件一起打包发给接手的人。
 
 事序的资料保存在独立的本地文件夹里，可以整库备份、用网盘同步，也可以复制到另一台电脑接着用。
+
+[![你以为的 vs 实际的 · 打了勾，事就办完了吗？](assets/periwinkle/cover-03.webp)](assets/periwinkle/cover-03.png)
+
+[![水墨路线总览 · 顺手记，跟到底](assets/periwinkle/cover-01.webp)](assets/periwinkle/cover-01.png)
 
 [![事序 SHIXU 功能总览](assets/periwinkle/01.webp)](assets/periwinkle/01.png)
 
