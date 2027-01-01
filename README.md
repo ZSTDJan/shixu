@@ -60,7 +60,7 @@ Version 0.3.21 brings date and reminder recognition in task titles, task-to-case
 **Win10 支持范围：** Windows 10 专业版 22H2 x64（19045.6456）。其它 Win10 版本、LTSC、ARM 和跨屏尚未验证。
 
 <!-- SHIXU_DOWNLOADS_START -->
-- [下载稳定版（推荐）](https://github.com/ZSTDJan/shixu/releases/download/v0.3.21/SHIXU-0.3.21-win-x64-setup.exe) · 0.3.21 · [更新说明](https://github.com/ZSTDJan/shixu/releases/tag/v0.3.21) — 适合日常持续使用。
+- [下载稳定版（推荐）](https://github.com/ZSTDJan/shixu/releases/download/v0.3.22/SHIXU-0.3.22-win-x64-setup.exe) · 0.3.22 · [更新说明](https://github.com/ZSTDJan/shixu/releases/tag/v0.3.22) — 适合日常持续使用。
 - [下载尝鲜版](https://github.com/ZSTDJan/shixu/releases/download/v0.3.20/SHIXU-0.3.20-preview-win-x64-setup.exe) · 0.3.20 · [更新说明](https://github.com/ZSTDJan/shixu/releases/tag/v0.3.20) — 提前体验新功能，参与测试反馈。
 当前稳定版已包含这批尝鲜改动，日常使用建议选择稳定版。
 <!-- SHIXU_DOWNLOADS_END -->
