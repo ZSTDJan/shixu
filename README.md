@@ -43,7 +43,7 @@ Version 0.3.21 brings date and reminder recognition in task titles, task-to-case
 
 </details>
 
-<p><a href="https://www.bilibili.com/video/BV1Hr2pziEK3/"><img src="assets/shixu-video-cover.webp" width="24%" align="middle" alt="事序演示视频封面「顺手记，跟到底」"></a>&nbsp; <strong><a href="https://www.bilibili.com/video/BV1Hr2pziEK3/">▶ 在 B 站观看完整演示</a></strong> <sub>10:24</sub></p>
+<p><strong><a href="https://www.bilibili.com/video/BV1Hr2pziEK3/">▶ 在 B 站观看完整演示（10:24）</a></strong></p>
 
 [![你以为的 vs 实际的 · 打了勾，事就办完了吗？](assets/periwinkle/cover-03.webp)](assets/periwinkle/cover-03.png)
 
